@@ -2,6 +2,17 @@
 title: CHANGELOG
 ---
 
+## 6.2.2
+
+- fix: allow SvelteKit v3 in peer
+- fix: remove node version from package.json `engines` for causing issues
+- chore: update deps to latest
+- chore: use `^` for dep versions
+
+## 6.2.1
+
+chore: update remark-frontmatter-yaml
+
 ## 6.2.0
 
 - update dependencies.
