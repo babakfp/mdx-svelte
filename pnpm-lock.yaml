@@ -9,32 +9,32 @@ importers:
   docs:
     dependencies:
       '@astrojs/markdown-remark':
-        specifier: ^7.3.9
+        specifier: ^7.4.0
         version: 7.4.0
       '@astrojs/starlight':
         specifier: ^0.42.11
         version: 0.42.11(@astrojs/markdown-remark@7.4.0)(astro@7.5.3(@astrojs/markdown-remark@7.4.0)(@types/node@26.6.12)(yaml@2.9.1))(typescript@6.0.3)
       '@fontsource-variable/jetbrains-mono':
-        specifier: ^5.3.0
+        specifier: ^5.3.1
         version: 5.3.1
       '@fontsource-variable/jost':
-        specifier: ^5.3.0
+        specifier: ^5.3.1
         version: 5.3.1
       astro:
-        specifier: ^7.4.12
+        specifier: ^7.5.3
         version: 7.5.3(@astrojs/markdown-remark@7.4.0)(@types/node@26.6.12)(yaml@2.9.1)
       mdx-svelte:
         specifier: workspace:*
         version: link:../package
       sharp:
-        specifier: ^0.35.5
+        specifier: ^0.35.6
         version: 0.35.6(@types/node@26.6.12)
     devDependencies:
       '@ianvs/prettier-plugin-sort-imports':
         specifier: ^4.7.1
         version: 4.7.1(prettier@3.10.3)
       prettier:
-        specifier: ^3.10.1
+        specifier: ^3.10.3
         version: 3.10.3
 
   package:
